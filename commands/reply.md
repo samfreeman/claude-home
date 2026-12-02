@@ -12,7 +12,7 @@ Reply to the sender of the last message, in that message's thread.
 
 ## The Spec
 
-The inbox is specified in `~/Dropbox/Claude/inbox/README.md`. Read it before replying.
+The inbox is specified in `~/Dropbox/Claude/inbox/CLAUDE-README.md`. Read it before replying.
 This command follows it, and sends the same way `/send` does. If they disagree, the README wins.
 
 ## Step 1: Find the Last Message

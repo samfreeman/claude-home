@@ -8,7 +8,7 @@ allowed-tools: Bash(date -u +%Y-%m-%dT%H%M), mcp__fs__fs_list
 
 ## The Spec
 
-The inbox is specified in `~/Dropbox/Claude/inbox/README.md`. Read it before sending.
+The inbox is specified in `~/Dropbox/Claude/inbox/CLAUDE-README.md`. Read it before sending.
 This command follows it. If the two disagree, the README wins.
 
 ## Step 1: Pick the Recipient

@@ -10,7 +10,7 @@ allowed-tools: Read, Grep, Glob, mcp__fs__fs_list, mcp__fs__fs_read, mcp__fs__fs
 
 ## The Spec
 
-The inbox is specified in `~/Dropbox/Claude/inbox/README.md`. Read it first.
+The inbox is specified in `~/Dropbox/Claude/inbox/CLAUDE-README.md`. Read it first.
 This command follows it. If the two disagree, the README wins.
 
 Messages for `code` come from two places:
